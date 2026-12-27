@@ -2,8 +2,8 @@
 
 Twiggy Genie is a full-stack food delivery platform exposing its commerce catalog, cart, and order lifecycle over a **per-user authenticated Streamable HTTP MCP server (`/mcp`)** alongside **Genie**, a streaming web AI ordering assistant with code-enforced safety guardrails.
 
-- **Live App:** `<WILL_UPDATE_AFTER_VERCEL_DEPLOY>`
-- **MCP Endpoint:** `<WILL_UPDATE_AFTER_VERCEL_DEPLOY>/mcp`
+- **Live App:** https://twiggy-genie-one-pearl.vercel.app
+- **MCP Endpoint:** `https://twiggy-genie-one-pearl.vercel.app/mcp`
 
 ---
 
